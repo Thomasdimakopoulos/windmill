@@ -7,8 +7,6 @@ import re
 import sys
 from collections import defaultdict
 
-import utils.transport
-import utils.session
 def summarize_schema(file_path):
     """
     Parses a PostgreSQL dump file and extracts a summarized schema.
