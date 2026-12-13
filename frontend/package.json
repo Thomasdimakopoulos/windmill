@@ -2,8 +2,8 @@
   "name": "windmill-components",
   "version": "1.500.2",
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build",
+    "dev": "node initiate && vite dev",
+    "build": "node initiate && vite build",
     "preview": "vite preview",
     "postinstall": "node scripts/untar_ui_builder.js && node scripts/patch_files.js",
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --threshold warning",
